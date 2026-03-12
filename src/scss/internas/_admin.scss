@@ -1,0 +1,168 @@
+.mensaje {
+  padding: 1rem 1.5rem;
+  color: #721c24;
+  background-color: #f8d7da;
+  border-left: 5px solid #c82333;
+  border-radius: 6px;
+  font-weight: 600;
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  &.error::before {
+  
+    font-size: 1.2rem;
+  }
+
+
+
+}
+
+
+.alerta {
+  padding: 1rem 1.5rem;
+  color: #2d8c46;
+  background-color: #ecfaf1;
+  border-left: 5px solid #23c865;
+  border-radius: 6px;
+  font-weight: 600;
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  &.exito::before {
+    
+    font-size: 1.2rem;
+  }
+
+
+
+}
+
+table.propiedades {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 3rem;
+  background-color: #ffffff;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+
+  thead {
+    background-color: #1cbbd7;
+    ;
+    color: #ffffff;
+    text-transform: uppercase;
+
+    th {
+      padding: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 0.05rem;
+      text-align: left;
+      font-size: 1.4rem;
+    }
+  }
+
+  tbody {
+    tr {
+      transition: background-color 0.3s ease;
+
+      &:nth-child(even) {
+        background-color: #f8f9fa;
+      }
+
+
+
+      td {
+        padding: 1.6rem;
+        border-bottom: 1px solid #e0e0e0;
+        font-size: 1.5rem;
+        color: #2d3436;
+        vertical-align: middle;
+
+        &:first-child {
+          font-weight: 700;
+          color: #00b894;
+        }
+      }
+    }
+  }
+
+  .imagen-tabla {
+    width: 12rem;
+    height: auto;
+    border-radius: 0.8rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  td a {
+    margin-right: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 0.6rem;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  td a:first-child {
+    background-color: #00b894;
+    color: white;
+
+    &:hover {
+      background-color: #019870;
+    }
+  }
+
+  td a:last-child {
+    background-color: #d63031;
+    color: white;
+
+    &:hover {
+      background-color: #b02627;
+    }
+  }
+}
+
+
+
+
+.btnEliminar {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: white;
+  background-color: #d63031;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  vertical-align: middle;
+  text-decoration: none;
+ 
+
+
+}
+
+.btnEliminar:hover {
+  background-color: #b02627;
+  transform: translateY(-2px);
+}
+
+.alerta.error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-left: 5px solid #c82333;
+}
+
+.alerta.error::before {
+  font-size: 1.2rem;
+  margin-right: .5rem;
+}

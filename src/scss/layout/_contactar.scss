@@ -1,0 +1,37 @@
+.no-webp .imagen-contacto{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+     url('../img/headerCasamoderna.jpg')
+}
+
+
+.webp .imagen-contacto{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+     url('../img/headerCasamoderna.webp')
+}
+
+
+
+.imagen-contacto{
+    background-position: center center;
+    background-size: cover;
+    padding: 5rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 7rem;
+    h2{
+        font-size: 3rem;
+        font-weight: bold;
+        color: white;
+    }
+
+
+    p{
+        font-size: 2rem;
+        color: white;
+    }
+}
+
+input:focus, textarea:focus {
+  transform: scale(1.01);
+}

@@ -1,0 +1,151 @@
+.dark-mode{
+    background-color: darken($grisOscuro, 10);
+
+    p ,a{
+        color: white;
+    }
+
+    .nosotros p{
+        color: white;
+    }
+
+    .nosotros{
+        background-color: darken($grisOscuro, 10);
+    }
+
+    .porqueNosotros{
+        background-color:   darken($grisOscuro, 10);
+
+        p{
+            color: white;
+        }
+
+
+    
+    }
+
+    .anuncio .contenido-anuncio{
+        background-color: $grisOscuro;
+      
+
+        h1,h2,h3{
+        color: white;
+    }
+
+    
+
+
+    
+}
+
+
+
+
+.anuncio{
+      border: 1px solid $grisOscuro;
+
+      
+}
+
+
+    h1,h2,h3{
+        color: white;
+    }
+
+
+ .iconos-caracteristicas img{
+        
+    filter: invert(100%);
+}
+
+
+    .iconos-caracteristicas p{
+
+      color: white;
+
+
+      }
+
+
+
+
+
+
+
+
+
+      .formulario {
+  background-color: $grisOscuro;
+  
+
+  fieldset {
+    border: 2px solid #100202;
+ 
+    &:hover {
+      border-color: #00b894; // Verde suave
+    }
+  }
+
+  legend {
+
+    color: #f1fcff;
+
+  }
+
+  label {
+    
+    color: #ffffff;
+    
+  }
+
+  input:not([type="submit"]),
+  textarea,
+  select {
+    
+    background-color: #f8f9fa;
+    border: 1px solid #dcdde1;
+   
+    &:focus {
+      outline: none;
+      border-color: #00b894;
+      box-shadow: 0 0 0 2px rgba(0, 184, 148, 0.2);
+    }
+  }
+
+  textarea {
+    height: 16rem;
+    resize: vertical;
+  }
+
+
+  
+  .forma-contacto {
+ 
+
+    label {
+      text-transform: none;
+      font-weight: 500;
+      margin: 0;
+      color: #ffffff;
+    }
+
+    input[type="radio"] {
+      margin: 0 0 0 0.5rem;
+      width: auto;
+      accent-color: #5ac4af;
+      transform: scale(1.2);
+    }
+  }
+
+}
+
+
+
+
+
+        
+
+
+}
+
+

@@ -1,0 +1,166 @@
+
+$celeste: #1cbbd7;
+$naranja: #e67e22;
+$amarillo-oro: #f1c40f;
+$gris-claro: #f9f9f9;
+$blanco: #ffffff;
+
+.anuncio-info {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: $gris-claro;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+    h1 {
+        font-size: 2.5rem;
+        color: #333;
+        margin-bottom: 0.5rem;
+    }
+    .precio {
+        font-size: 2rem;
+        font-weight: bold;
+        color: $celeste;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+    .descripcion p {
+        font-size: 1.8rem;
+        text-align: left;
+        line-height: 1.6;
+        color: #555;
+    }
+}
+
+
+.anuncio-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+
+    img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 8px;
+        transition: transform 0.3s ease;
+        &:hover { transform: scale(1.03); }
+    }
+}
+
+.vendedor-card {
+    background-color: $gris-claro;
+    border-radius: 8px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    
+    @media (max-width: 768px) { flex-direction: column; text-align: center; }
+
+    .vendedor-imagen img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid $blanco;
+    }
+}
+
+.vendedor-extras {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    @media (min-width: 768px) {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+    }
+}
+
+
+.resena-item {
+    display: flex !important; 
+    gap: 2rem;
+    align-items: flex-start;
+    padding: 2rem;
+    background: white;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+
+    .resena-avatar {
+        flex: 0 0 120px;
+        img, .no-foto {
+            width: 120px !important;
+            height: 120px !important;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    }
+
+    .resena-contenido {
+        flex: 1;
+        .usuario { font-weight: 700; font-size: 1.8rem; margin: 0; }
+        .estrellas { color: $amarillo-oro !important; font-size: 1.4rem; margin: 0.5rem 0; display: block; }
+        .comentario { font-style: italic; color: #555; font-size: 1.5rem; margin: 0; }
+    }
+}
+
+
+.form-resena-box {
+    margin-top: 3rem;
+    padding: 2rem;
+    background-color: #f8f9fa;
+    border-radius: 1rem;
+    border: 1px solid #e1e1e1;
+
+    h4 { margin-bottom: 1.5rem; font-size: 2rem; }
+
+    .campo {
+        margin-bottom: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        label { font-weight: bold; margin-bottom: 0.5rem; }
+        input, select, textarea { padding: 1rem; border: 1px solid #ccc; border-radius: 0.5rem; }
+        textarea { height: 10rem; resize: none; }
+    }
+}
+
+
+.columna-contacto {
+    .contacto-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        border: 1px solid #eee;
+
+        .formulario-contacto-visual {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            input, textarea { padding: 1rem; border: 1px solid #ccc; border-radius: 0.5rem; }
+            textarea { height: 12rem; resize: none; }
+        }
+    }
+}
+
+
+
+.form-eliminar {
+    margin-top: 1rem;
+    text-align: right;
+    input[type="submit"] {
+        background-color: #e74c3c;
+        color: white;
+        border: none;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        cursor: pointer;
+        &:hover { background-color: #c0392b; }
+    }
+}

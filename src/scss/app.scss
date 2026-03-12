@@ -1,0 +1,29 @@
+@import 'base/normalize';
+@import 'base/variables';
+@import 'base/mixins';
+@import 'base/globales';
+@import 'base/utilidades';
+@import 'base/botones';
+@import 'base/darkMode';
+
+
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/navegacion';
+@import 'layout/nosotros';
+@import 'layout/anuncios';
+@import 'layout/contactar';
+@import 'layout/formulario';
+@import 'layout/formCRUD';
+
+
+
+
+
+
+
+@import 'internas/nosotros2';
+@import 'internas/anuncio';
+@import 'internas/admin';
+
+

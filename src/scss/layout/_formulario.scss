@@ -1,0 +1,112 @@
+.formulario {
+  background-color: #ffffff;
+  padding: 3rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  max-width: 60rem;
+  margin: 0 auto;
+
+  fieldset {
+    border: 2px solid #e0e0e0;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    padding: 2rem 2.5rem;
+    transition: border 0.3s ease;
+
+    &:hover {
+      border-color: #00b894; 
+    }
+  }
+
+  legend {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #2d3436;
+    margin-bottom: 1.5rem;
+  }
+
+  label {
+    font-weight: 600;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.8rem;
+    color: #636e72;
+    letter-spacing: 0.05rem;
+  }
+
+  input:not([type="submit"]),
+  textarea,
+  select {
+    padding: 1.2rem 1.5rem;
+    display: block;
+    width: 100%;
+    background-color: #f8f9fa;
+    border: 1px solid #dcdde1;
+    border-radius: 0.8rem;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: #00b894;
+      box-shadow: 0 0 0 2px rgba(0, 184, 148, 0.2);
+    }
+  }
+
+  textarea {
+    height: 16rem;
+    resize: vertical;
+  }
+
+  .forma-contacto {
+    max-width: 28rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+
+    label {
+      text-transform: none;
+      font-weight: 500;
+      margin: 0;
+      color: #2d3436;
+    }
+
+    input[type="radio"] {
+      margin: 0 0 0 0.5rem;
+      width: auto;
+      accent-color: #00b894;
+      transform: scale(1.2);
+    }
+  }
+
+  .boton-verde {
+    background-color: #00b894;
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 0.8rem;
+    padding: 1.3rem 3rem;
+    cursor: pointer;
+    font-size: 1.6rem;
+    letter-spacing: 0.05rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+
+    &:hover {
+      background-color: #019870;
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  p {
+    font-size: 1.5rem;
+    color: #2d3436;
+    margin: 2rem 0 1rem 0;
+  }
+}

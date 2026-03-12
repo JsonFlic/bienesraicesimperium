@@ -1,0 +1,187 @@
+
+
+.contenedor-anuncios {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 3rem;
+    margin-bottom: 4rem;
+
+    @include tablet {
+   
+        grid-template-columns: 1fr; 
+        gap: 4rem;
+    }
+}
+
+
+.anuncio {
+   background: linear-gradient(180deg, #ffffff 70%, #def6ff 95%);
+    border: 1px solid #f0f0f0;
+    border-radius: 0.8rem;     
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    
+    overflow: hidden;
+
+
+    
+
+
+ 
+    display: flex;
+    flex-direction: column; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        
+    }
+
+  
+    @include tablet {
+        flex-direction: row; 
+        min-height: 28rem;   
+        align-items: stretch; 
+    }
+
+
+    picture {
+        width: 100%;
+        overflow: hidden;
+
+        @include tablet {
+            width: 45%; /* La foto ocupa el 45% del ancho */
+            flex-shrink: 0; /* Evita que la foto se aplaste */
+        }
+
+        img {
+            width: 100%;
+            height: 25rem; /* Altura en celular */
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+
+            @include tablet {
+                height: 100%; /* En horizontal llena toda la altura */
+                border-radius: 0;
+            }
+        }
+    }
+
+    &:hover picture img {
+        transform: scale(1.05);
+    }
+
+   
+    .contenido-anuncio {
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1; /* Ocupa todo el espacio restante */
+        justify-content: center; /* Centrado verticalmente */
+
+        @include tablet {
+            padding: 3rem; /* Más espacio en PC */
+            width: 55%;    /* El texto ocupa el 55% restante */
+        }
+
+        h3 {
+            margin: 0 0 1rem 0;
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: #0F172A; 
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #666;
+            font-size: 1.5rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            
+         
+            display: -webkit-box;
+            -webkit-line-clamp: 3; 
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .precio {
+            color: #2da1d7; 
+            font-size: 2.4rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 2rem;
+        }
+
+       
+        .iconos-caracteristicas {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 2.5rem 0;
+            display: flex;
+            gap: 2.5rem;
+
+            li {
+                display: flex;
+                align-items: center;
+                gap: 0.8rem;
+                
+                img {
+                    width: 2.5rem;
+                    height: 2.5rem;
+                    opacity: 0.7;
+                }
+                
+                p {
+                    margin: 0;
+                    font-weight: 700;
+                    color: #444;
+                    font-size: 1.4rem;
+                }
+            }
+        }
+
+    
+        .boton {
+            background-color: #1cbbd7; 
+            color: #fff;
+            text-align: center;
+            padding: 1rem 3rem;
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            border-radius: 0.4rem;
+            border: none;
+            align-self: flex-start; /* El boton se queda a la izquierda, no se estira */
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+
+            &:hover {
+                background-color: #128da3; 
+            }
+        }
+    }
+}
+
+
+.anuncio {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

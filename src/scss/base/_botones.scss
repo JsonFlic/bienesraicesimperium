@@ -1,0 +1,32 @@
+.boton{
+    @include boton;
+    display: block;
+     
+}
+
+.boton2{
+    @include boton;
+    display: block;
+    margin-top: 2rem;
+    padding: 1rem;
+
+}
+
+.botonContacto{
+       @include boton;
+}
+
+
+
+.boton:hover{
+    transition: 0.6s ease;
+    background-color: white;
+    color: black;
+   
+    
+}
+
+
+.boton3{
+    @include botonCRUD;
+}
